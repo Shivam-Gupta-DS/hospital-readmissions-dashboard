@@ -1,0 +1,20 @@
+{
+  "name": "Hospital Quality & Readmissions",
+  "dataColors": ["#B95016", "#087F78", "#7C8FA3", "#153453", "#D97736", "#4D9D98", "#A8B8C9"],
+  "background": "#E9EDF2",
+  "foreground": "#153453",
+  "tableAccent": "#087F78",
+  "good": "#087F78",
+  "neutral": "#7C8FA3",
+  "bad": "#B95016",
+  "visualStyles": {
+    "*": {
+      "*": {
+        "title": [{ "show": true, "fontFace": "Segoe UI", "fontSize": 12, "fontColor": { "solid": { "color": "#153453" } } }],
+        "labels": [{ "fontFace": "Segoe UI", "color": { "solid": { "color": "#153453" } } }],
+        "background": [{ "show": true, "color": { "solid": { "color": "#FFFFFF" } }, "transparency": 0 }],
+        "border": [{ "show": false }]
+      }
+    }
+  }
+}
