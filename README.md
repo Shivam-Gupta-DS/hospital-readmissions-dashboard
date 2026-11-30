@@ -71,7 +71,8 @@ hospital-readmissions-dashboard/
   hospital_quality_report.pdf
   hospital_quality_analysis.xlsx
   Business Problem Statements.docx
-  hospital_dashboard_theme.json
+  Hospital_Readmissions_theme.json
+  Hospital_Readmissions_Walkthrough.pptx
   README.md
   images/
   data/
